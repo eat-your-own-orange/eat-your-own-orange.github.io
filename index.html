@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>p5.js + MindAR</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  
+  <script type="module" src="bibs/mindar-image.prod.js"></script>
+  <script type="text/javascript" src="bibs/p5.min.js"></script>
+  <script type="text/javascript" src="bibs/ar.js"></script>
+  <script type="text/javascript" src="sketch.js"></script>
+
+  <script type="text/javascript" src="cenario_1.js"></script>
+  <script type="text/javascript" src="cenario_2.js"></script>
+  <script type="text/javascript" src="cenario_3.js"></script>
+  <script type="text/javascript" src="cenario_4.js"></script>
+  <script type="text/javascript" src="cenario_5.js"></script>
+  <script type="text/javascript" src="cenario_6.js"></script>
+  <script type="text/javascript" src="cenario_7.js"></script>
+  
+    <style>
+    html 
+    {
+      background-color: black;
+    }
+
+    body 
+    {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background-color: transparent;
+    }
+
+    #camara 
+    {
+      position: fixed; 
+      inset: 0;
+      width: 100vw; 
+      height: 100vh;
+      object-fit: cover;
+      z-index: -1;
+      /* transform: scaleX(-1); para inverter a camara, no caso de PC */
+    }
+
+    canvas 
+    {
+      position: fixed;
+      inset: 0;
+      /* transform: scaleX(-1); para inverter a camara, no caso de PC */
+    }
+  </style>
+</head>
+
+<body></body>
+
+</html>
