@@ -68,7 +68,7 @@ function cenario_1() {
     }
   }
 
-  if (valor_anim_scale_cenario_1 >= 0.1) {
+  if (valor_anim_scale_cenario_1 >= 2) {
     cenario_num = 2;
   }
 }
